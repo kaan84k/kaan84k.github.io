@@ -4,25 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="An educational platform creating AI-powered tools and interactive experiences to make complex concepts easier to understand." />
-    <meta name="theme-color" content="#0b1118" />
+    <meta name="theme-color" content="#121110" />
     <meta property="og:title" content="Learnova AI Lab" />
     <meta property="og:description" content="Explore. Interact. Understand. An educational platform creating AI-powered tools and interactive experiences to make complex concepts easier to understand." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kaan84k.github.io/lab/" />
     <meta property="og:image" content="https://kaan84k.github.io/assets/lab/digital-village-3d.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/lab-hero.webp" as="image" />
     <link rel="canonical" href="https://kaan84k.github.io/lab/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="../assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add('js');
       try { const theme = localStorage.getItem('portfolio-theme');
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch (_) {}
     </script>
-    <link rel="stylesheet" href="../styles.css?v=20261117" />
-    <link rel="stylesheet" href="lab.css?v=20261117-2" />
+    <link rel="stylesheet" href="../styles.css?v=20261204" />
+    <link rel="stylesheet" href="lab.css?v=20261204" />
     <title>Learnova AI Lab - Explore. Interact. Understand.</title>
   </head>
   <body>
@@ -34,11 +35,12 @@
       </a>
 
       <nav id="main-navigation" class="nav" aria-label="Main navigation" data-nav>
+        <a href="../">Portfolio</a>
         <a href="../#work">Work</a>
         <a href="./" aria-current="page">Learnova AI Lab</a>
         <a href="../#capabilities">Capabilities</a>
         <a href="../#experience">Experience</a>
-        <a href="../#contact">Contact</a>
+        <a class="nav-contact" href="../#contact">Contact</a>
       </nav>
 
       <div class="header-actions">
@@ -55,14 +57,7 @@
             ></path>
           </svg>
         </button>
-        <a
-          class="button button-small button-quiet header-github"
-          href="https://github.com/kaan84k"
-          target="_blank"
-          rel="noreferrer"
-        >
-          GitHub <span aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
-        </a>
+        <a class="button button-light header-contact" href="../#contact">Get in touch <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
         <button
           class="menu-button"
           type="button"
@@ -76,60 +71,48 @@
     </header>
 
     <main id="main" class="lab-main">
-      <section class="lab-hero" aria-labelledby="lab-title">
-        <div class="lab-hero-copy">
-          <p class="section-index"><span></span> An educational platform</p>
-          <h1 id="lab-title">Learnova <span class="lab-title-line">AI Lab<span class="heading-dot" aria-hidden="true">.</span></span></h1>
-          <p class="lab-hero-heading">Explore. Interact. Understand.</p>
-          <p class="lab-hero-description">An educational platform creating AI-powered tools and interactive experiences to make complex concepts easier to understand.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#experiments">Explore the experiments <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
-            <a class="lab-back-link" href="../">Back to portfolio <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+      <section class="hero-banner lab-hero" id="top" aria-labelledby="lab-title">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="hero-kicker">An independent learning platform</p>
+            <h1 id="lab-title">Learnova<br />AI Lab.</h1>
           </div>
-          <div class="lab-hero-meta"><span><i aria-hidden="true"></i> 03 live experiments</span><span>Accessible. Engaging. Practical.</span></div>
-        </div>
-        <div class="lab-orbit" aria-hidden="true">
-          <div class="lab-orbit-ring ring-one"></div>
-          <div class="lab-orbit-ring ring-two"></div>
-          <div class="lab-orbit-ring ring-three"></div>
-          <span class="lab-orbit-label orbit-label-one">EXPLORE</span>
-          <span class="lab-orbit-label orbit-label-two">LEARN</span>
-          <div class="lab-orbit-core">
-            <svg viewBox="0 0 100 100" fill="none"><path d="m50 13 33 19v37L50 88 17 69V32z" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="1.4"/><path d="m17 32 33 19 33-19M50 51v37" stroke="currentColor" stroke-width="1.4"/><path d="m34 30 16-9 16 9-16 9z" fill="currentColor" fill-opacity=".45"/></svg>
+          <div class="hero-summary">
+            <p class="hero-statement">Explore. Interact. Understand.</p>
+            <p>AI-powered tools and interactive experiences that make complex concepts easier to understand.</p>
+            <a class="button button-light" href="#experiments">Explore the experiments <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
           </div>
-          <span class="lab-orbit-satellite satellite-one"></span>
-          <span class="lab-orbit-satellite satellite-two"></span>
-          <p class="lab-orbit-caption">A SMALL IDEA. A NEW POSSIBILITY.</p>
         </div>
+        <nav class="hero-topics" aria-label="Learning experiments">
+          <a href="#village-title">Digital Village 3D <span>Explore digital devices</span></a>
+          <a href="#logiclab-title">LogicLab <span>Build a digital circuit</span></a>
+          <a href="#protocol-title">Protocol Explorer <span>Follow a network packet</span></a>
+        </nav>
       </section>
 
       <aside class="lab-vision" aria-labelledby="lab-vision-title">
-        <h2 class="section-index" id="lab-vision-title"><span></span> Our vision</h2>
+        <h2 class="section-index" id="lab-vision-title">Our vision</h2>
         <p>To make learning accessible, engaging, and practical for every learner.</p>
       </aside>
 
-      <section class="lab-experiments" id="experiments" aria-labelledby="experiments-title">
+      <section class="lab-experiments section" id="experiments" aria-labelledby="experiments-title">
         <div class="section-heading">
           <div>
-            <p class="section-index"><span></span> 01 / The experiments</p>
+            <p class="section-index">The experiments</p>
             <h2 id="experiments-title">Learning, brought to life<span class="heading-dot">.</span></h2>
           </div>
-          <p>Less scrolling through notes. More exploring, trying, and discovering. Explore a digital village, build logic circuits, and follow the packets behind everyday connections.</p>
+          <p>Explore a digital village, build logic circuits, and follow the packets behind everyday connections.</p>
         </div>
-        <div class="lab-shelf-meta"><span class="lab-shelf-label">The experiment shelf</span><span>03 experiments / Ready to explore</span></div>
 
         <div class="lab-project-grid">
           <article class="lab-experiment" aria-labelledby="village-title">
             <div class="lab-experiment-visual">
-              <div class="lab-window-bar"><span><i></i><i></i><i></i></span><span>01 / DIGITAL VILLAGE 3D</span><span class="lab-live-badge">Live</span></div>
               <a class="lab-preview-link" href="https://digital-village-3d.vercel.app/" target="_blank" rel="noreferrer" aria-label="Explore Digital Village 3D (opens in a new tab)">
                 <img src="../assets/lab/digital-village-3d.jpg" width="1280" height="800" alt="A 3D village with colourful ICT learning destinations, virtual tutors, and a progress panel." fetchpriority="high" />
-                <span class="lab-preview-action">Step inside <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
               </a>
-              <div class="lab-experiment-tags"><span>3D learning</span><span>ICT revision</span><span>AI-assisted build</span></div>
             </div>
             <div class="lab-experiment-copy">
-              <p class="section-index"><span></span> Interactive learning</p>
+              <p class="section-index">Interactive learning</p>
               <h3 id="village-title">Digital Village <span>3D</span></h3>
               <p>An ICT revision session, reimagined as a little world. Walk between learning destinations, meet virtual tutors, and test what you’ve learned with checkpoint quizzes.</p>
               <ul class="lab-feature-list">
@@ -148,15 +131,12 @@
 
           <article class="lab-experiment" aria-labelledby="logiclab-title">
             <div class="lab-experiment-visual">
-              <div class="lab-window-bar"><span><i></i><i></i><i></i></span><span>02 / LOGICLAB</span><span class="lab-live-badge">Live</span></div>
               <a class="lab-preview-link" href="https://logic-lab-sigma.vercel.app/" target="_blank" rel="noreferrer" aria-label="Explore LogicLab (opens in a new tab)">
                 <img src="../assets/lab/logiclab.jpg" width="1440" height="900" alt="LogicLab showing input switches wired to XOR and AND gates, with sum and carry output LEDs." loading="lazy" />
-                <span class="lab-preview-action">Try a circuit <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
               </a>
-              <div class="lab-experiment-tags"><span>Digital logic</span><span>Live simulation</span><span>Learning by building</span></div>
             </div>
             <div class="lab-experiment-copy">
-              <p class="section-index"><span></span> Computing education</p>
+              <p class="section-index">Computing education</p>
               <h3 id="logiclab-title">Logic<span>Lab</span></h3>
               <p>A hands-on sandbox for understanding digital logic. Drop gates onto the canvas, connect them with wires, and flip inputs to see how signals travel through a circuit in real time.</p>
               <ul class="lab-feature-list">
@@ -175,15 +155,12 @@
 
           <article class="lab-experiment" aria-labelledby="protocol-title">
             <div class="lab-experiment-visual">
-              <div class="lab-window-bar"><span><i></i><i></i><i></i></span><span>03 / PROTOCOL EXPLORER</span><span class="lab-live-badge">Live</span></div>
               <a class="lab-preview-link" href="https://protocol-explorer-rust.vercel.app/" target="_blank" rel="noreferrer" aria-label="Explore Protocol Explorer (opens in a new tab)">
                 <img src="../assets/lab/protocol-explorer.jpg" width="1440" height="900" alt="Protocol Explorer showing an HTTP network diagram, a categorized protocol library, and guided lesson explanations." loading="lazy" />
-                <span class="lab-preview-action">Follow a packet <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
               </a>
-              <div class="lab-experiment-tags"><span>Networking</span><span>Packet journeys</span><span>Guided lessons</span></div>
             </div>
             <div class="lab-experiment-copy">
-              <p class="section-index"><span></span> Networking education</p>
+              <p class="section-index">Networking education</p>
               <h3 id="protocol-title">Protocol <span>Explorer</span></h3>
               <p>Make the internet’s invisible exchanges visible. Follow animated packet journeys, step through protocol lessons, and inspect the messages behind everyday connections.</p>
               <ul class="lab-feature-list">
@@ -203,35 +180,35 @@
         <p class="lab-content-note">Digital Village uses original, specification-aligned revision notes and practice questions. It is an independent learning experiment, not an official Pearson resource.</p>
       </section>
 
-      <section class="lab-approach" aria-labelledby="lab-approach-title">
+      <section class="lab-approach section" aria-labelledby="lab-approach-title">
         <div class="section-heading">
           <div>
-            <p class="section-index"><span></span> 02 / A little intention</p>
-            <h2 id="lab-approach-title">Technology that makes<br />room for curiosity.</h2>
+            <p class="section-index">How we build</p>
+            <h2 id="lab-approach-title">Technology that makes room for curiosity.</h2>
           </div>
           <p>AI helps me build and iterate. My perspective as a computing educator shapes what gets built: tools that make a topic easier to explore, understand, and remember.</p>
         </div>
-        <div class="lab-principles">
-          <article><span class="lab-principle-number">01</span><h3>Explore an idea.</h3><p>Make abstract topics tangible through worlds, visual explanations, and hands-on interaction.</p><span class="lab-principle-tag">LEARNING BY DOING</span></article>
-          <article><span class="lab-principle-number">02</span><h3>Try. Check. Learn.</h3><p>Give learners a way to test an idea, get feedback, and come back with a better understanding.</p><span class="lab-principle-tag">CURIOSITY INTO CONFIDENCE</span></article>
-          <article><span class="lab-principle-number">03</span><h3>Keep it approachable.</h3><p>Start in a browser. Explore at your own pace. Let the technology support the learning experience.</p><span class="lab-principle-tag">SMALL STEPS, USEFUL TOOLS</span></article>
+        <div class="capability-list lab-principles">
+          <article class="capability"><h3>Explore an idea.</h3><p>Make abstract topics tangible through worlds, visual explanations, and hands-on interaction.</p></article>
+          <article class="capability"><h3>Try. Check. Learn.</h3><p>Give learners a way to test an idea, get feedback, and come back with a better understanding.</p></article>
+          <article class="capability"><h3>Keep it approachable.</h3><p>Start in a browser. Explore at your own pace. Let the technology support the learning experience.</p></article>
         </div>
       </section>
 
-      <aside class="lab-next" aria-label="Suggest an educational experiment">
-        <div><p class="section-index"><span></span> More ideas on the horizon</p><h2>What could learning look like next?</h2><p>The lab grows one experiment at a time. Have a topic that could use a different kind of explanation?</p></div>
-        <a class="button button-text" href="../#contact">Let’s talk about it <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+      <aside class="lab-next section" aria-label="Suggest an educational experiment">
+        <div><p class="section-index">Suggest an experiment</p><h2>What could learning look like next?</h2><p>The lab grows one experiment at a time. Have a topic that could use a different kind of explanation?</p></div>
+        <a class="button button-light" href="../#contact">Let’s talk about it <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
       </aside>
     </main>
     <footer class="footer">
-      <div class="brand footer-brand">
+      <a class="brand footer-brand" href="./">
         <img class="brand-logo brand-logo-dark" src="../assets/branding/learnova-dark.svg" width="917" height="280" alt="Learnova AI Lab" />
         <img class="brand-logo brand-logo-light" src="../assets/branding/learnova-light.svg" width="917" height="280" alt="Learnova AI Lab" />
-      </div>
-      <p>Explore. Interact. Understand.</p>
+      </a>
+      <a class="footer-link" href="../">Back to portfolio <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
       <p>© <span data-year></span> Kalana Hewapathirana</p>
     </footer>
 
-    <script src="../site.js?v=20261116" defer></script>
+    <script src="../site.js?v=20261204" defer></script>
   </body>
 </html>

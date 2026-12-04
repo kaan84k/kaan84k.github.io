@@ -10,7 +10,7 @@ A responsive, accessible portfolio presenting Kalana's work across AI/ML, full-s
 - Project filters for AI/ML, engineering, and education
 - Interactive AND-gate demo inspired by LogicLab
 - Learnova AI Lab at `/lab/`, a responsive two-column showcase of Digital Village 3D, LogicLab, and Protocol Explorer
-- Self-hosted Poppins body text and Space Grotesk headings, responsive mobile navigation, and light/dark themes
+- Self-hosted DM Sans body text and Space Grotesk headings, responsive mobile navigation, and light/dark themes
 - Content remains visible without JavaScript; preference storage is optional
 - No build step or runtime dependency
 - Semantic HTML, keyboard-friendly controls, and reduced-motion support
@@ -28,7 +28,7 @@ Alternatively, use `npx serve .` if Node.js is available.
 
 Fonts are included in `assets/fonts/` under their accompanying SIL Open Font
 Licenses (Fontsource packages, version 5.3.0). No external font request or build
-step is required. The GitHub profile image has a styled monogram fallback.
+step is required. The About section uses the GitHub profile photo with a warm colour treatment and a monogram fallback.
 
 Visit `/lab/` on the same server to browse Learnova AI Lab. Shared theme, navigation,
 and footer behavior lives in `site.js`; portfolio filters and the AND-gate demo

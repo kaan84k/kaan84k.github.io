@@ -7,7 +7,7 @@
       name="description"
       content="Portfolio of Kalana Hewapathirana - AI/ML engineer, full-stack developer, and computing educator building practical technology products."
     />
-    <meta name="theme-color" content="#0b1118" />
+    <meta name="theme-color" content="#121110" />
     <meta
       property="og:title"
       content="Kalana Hewapathirana - AI/ML &amp; Full-Stack Developer"
@@ -19,7 +19,8 @@
     <meta property="og:type" content="website" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/portfolio-hero.webp" as="image" />
     <link rel="canonical" href="https://kaan84k.github.io/" />
     <meta property="og:url" content="https://kaan84k.github.io/" />
     <meta name="twitter:card" content="summary" />
@@ -29,7 +30,7 @@
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch (_) {}
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261117" />
+    <link rel="stylesheet" href="styles.css?v=20261204" />
     <title>Kalana Hewapathirana - Portfolio</title>
     <script type="application/ld+json">
       {
@@ -58,11 +59,12 @@
       </a>
 
       <nav id="main-navigation" class="nav" aria-label="Main navigation" data-nav>
+        <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="lab/">Learnova AI Lab</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a class="nav-contact" href="#contact">Contact</a>
       </nav>
 
       <div class="header-actions">
@@ -79,14 +81,7 @@
             ></path>
           </svg>
         </button>
-        <a
-          class="button button-small button-quiet header-github"
-          href="https://github.com/kaan84k"
-          target="_blank"
-          rel="noreferrer"
-        >
-          GitHub <span aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
-        </a>
+        <a class="button button-light header-contact" href="#contact">Get in touch <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
         <button
           class="menu-button"
           type="button"
@@ -100,97 +95,59 @@
     </header>
 
     <main id="main">
-      <section class="hero section" id="top">
-        <div class="hero-copy reveal">
-          <div class="availability">
-            <span></span> Available for new opportunities
+      <section class="hero-banner portfolio-hero" id="top" aria-labelledby="portfolio-title">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="hero-kicker">Hey, I’m Kalana Hewapathirana</p>
+            <h1 id="portfolio-title">Developer.<br />Educator.</h1>
           </div>
-          <p class="eyebrow">Hello, I’m Kalana - developer &amp; educator</p>
-          <h1>Practical AI.<br />Thoughtful code.<br /><em>Human impact.</em></h1>
-          <p class="hero-lede">I turn complex ideas into useful software. Building AI tools, thoughtful web experiences, and better ways to learn - from Sri Lanka, for people everywhere.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work"
-              >Explore my work <svg class="arrow-icon arrow-down" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a
-            >
-            <a class="button button-text" href="#contact"
-              >Let’s talk <span aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span></a
-            >
+          <div class="hero-summary">
+            <p class="hero-statement">Practical AI. Thoughtful code. Human impact.</p>
+            <p>I build AI tools, web products, and hands-on learning experiences from Sri Lanka.</p>
+            <a class="button button-light" href="#work">Explore my work <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
           </div>
-          <nav class="social-rail" aria-label="Professional accounts">
-            <span>Find me on</span>
-            <a
-              href="https://github.com/kaan84k"
-              target="_blank"
-              rel="noreferrer"
-              >GitHub <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
-            >
-            <a
-              href="https://www.linkedin.com/in/hewapathirana-kr/"
-              target="_blank"
-              rel="noreferrer"
-              >LinkedIn <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
-            >
-            <a
-              href="https://medium.com/@kalanarandil"
-              target="_blank"
-              rel="noreferrer"
-              >Medium <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
-            >
-            <a
-              href="https://huggingface.co/kaan84"
-              target="_blank"
-              rel="noreferrer"
-              >Hugging Face <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
-            >
-          </nav>
         </div>
-
-        <div
-          class="hero-visual reveal"
-          data-delay="1"
-          aria-label="About Kalana"
-        >
-          <div class="profile-card">
-            <div class="profile-topline">
-              <span>A LITTLE ABOUT ME</span><span class="live-dot"></span>
-            </div>
-            <div class="portrait-shell">
-              <img
-                src="https://avatars.githubusercontent.com/u/157311931?v=4"
-                alt="Kalana Hewapathirana"
-                width="460"
-                height="460"
-                loading="eager"
-                onerror="this.hidden=true;this.nextElementSibling.hidden=false"
-              />
-              <div class="portrait-fallback" hidden><span>KH<span class="fallback-period">.</span></span><small>Curiosity meets craft.</small></div>
-            </div>
-            <div class="profile-meta">
-              <div><span>Based in</span><strong>Sri Lanka</strong></div>
-              <div><span>Focus</span><strong>Useful AI</strong></div>
-            </div>
-          </div>
-          <div class="floating-chip chip-code"><span>&lt;/&gt;</span><div>Ideas into interfaces<small>Built with care. Made to work.</small></div></div>
-          <div class="floating-chip chip-ai"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg> AI with a purpose</div>
-          <p class="visual-caption"><span>DEVELOPER. EDUCATOR. ALWAYS CURIOUS.</span><span aria-hidden="true">01 / ∞</span></p>
-        </div>
-
-        <div class="hero-proof reveal">
-          <div><span class="proof-number" aria-hidden="true">01</span><div><strong>Applied AI</strong><span>Speech, vision &amp; retrieval</span></div></div>
-          <div><span class="proof-number" aria-hidden="true">02</span><div><strong>Software engineering</strong><span>Interfaces, APIs &amp; developer tools</span></div></div>
-          <div><span class="proof-number" aria-hidden="true">03</span><div><strong>Computing education</strong><span>Making technical ideas accessible</span></div></div>
-        </div>
+        <nav class="hero-topics" aria-label="Areas of work">
+          <a href="#work">Applied AI <span>Speech, vision &amp; retrieval</span></a>
+          <a href="#capabilities">Software engineering <span>Interfaces, APIs &amp; developer tools</span></a>
+          <a href="lab/">Computing education <span>Learnova AI Lab</span></a>
+        </nav>
       </section>
 
-      <section class="statement section reveal" aria-label="Professional approach">
-        <p class="section-index"><span></span> The approach</p>
-        <div><h2>Build with purpose.<br/><span>Explain with clarity.</span></h2>
-        <p class="statement-note">My work connects machine learning, software engineering, and the classroom. I care about tools that solve real problems - and make sense to the people using them.</p></div>
+      <nav class="social-rail" aria-label="Professional accounts">
+        <span>Find me on</span>
+        <a href="https://github.com/kaan84k" target="_blank" rel="noreferrer">GitHub <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+        <a href="https://www.linkedin.com/in/hewapathirana-kr/" target="_blank" rel="noreferrer">LinkedIn <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+        <a href="https://medium.com/@kalanarandil" target="_blank" rel="noreferrer">Medium <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+        <a href="https://huggingface.co/kaan84" target="_blank" rel="noreferrer">Hugging Face <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+      </nav>
+
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="section-index">About me</p>
+          <h2 id="about-title">Build with purpose.<br />Explain with clarity.</h2>
+          <p class="about-lede">I connect machine learning, software engineering, and the classroom.</p>
+          <p>I’m a developer and computing educator based in Sri Lanka. I build tools that solve practical problems and give learners a hands-on way to understand technical ideas.</p>
+          <p class="availability"><span></span> Available for new opportunities</p>
+          <a class="button button-text" href="#experience">My experience <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
+        </div>
+        <figure class="portrait-shell">
+          <img
+            src="https://avatars.githubusercontent.com/u/157311931?v=4"
+            alt="Kalana Hewapathirana"
+            width="460"
+            height="460"
+            loading="lazy"
+            onerror="this.hidden=true;this.nextElementSibling.hidden=false"
+          />
+          <div class="portrait-fallback" aria-hidden="true" hidden>KH<span>.</span></div>
+          <figcaption>Kalana Hewapathirana <span>Sri Lanka</span></figcaption>
+        </figure>
       </section>
 
       <aside class="lab-teaser section" aria-label="Explore Learnova AI Lab">
         <div>
-          <p class="section-index"><span></span> Educational tools and experiences</p>
+          <p class="section-index">Learning by doing</p>
           <h2>Learnova AI Lab</h2>
           <p class="lab-teaser-tagline">Explore. Interact. Understand.</p>
           <p>An educational platform creating AI-powered tools and interactive experiences to make complex concepts easier to understand.</p>
@@ -199,13 +156,13 @@
       </aside>
 
       <section class="work section" id="work">
-        <div class="section-heading reveal">
+        <div class="section-heading">
           <div>
-            <p class="section-index"><span></span> Ideas, made real</p>
+            <p class="section-index">Portfolio</p>
             <h2>Selected work<span class="heading-dot">.</span></h2>
           </div>
           <p>
-            Explore applied AI, public-data tools, developer utilities, and interactive learning experiences. Filter by the work that interests you.
+            Applied AI, public-data tools, developer utilities, and interactive learning experiences.
           </p>
         </div>
 
@@ -218,9 +175,8 @@
           </div>
           <span class="project-count" role="status" aria-live="polite" data-project-count>11 projects</span>
         </div>
-        <article class="feature-project project-logic reveal" data-project data-category="education engineering">
+        <article class="feature-project project-logic" data-project data-category="education engineering">
           <div class="project-copy">
-            <div class="project-number">FEATURED BUILD <span>01 / 11</span></div>
             <div class="project-type">EdTech · TypeScript · Open source</div>
             <h3>LogicLab</h3>
             <p>
@@ -250,9 +206,8 @@
             </div>
           </div>
           <div class="project-preview logic-preview">
-            <div class="preview-toolbar"><i></i><i></i><i></i><span>logiclab / interactive preview</span></div>
+            <p class="preview-toolbar">Interactive AND gate</p>
             <div class="logic-demo">
-              <p class="demo-eyebrow">A SMALL IDEA. A LIVE RESULT.</p>
               <div class="circuit">
                 <div class="circuit-inputs">
                   <button type="button" class="signal" data-input="a" aria-pressed="true" aria-label="Input A, on">A <b>1</b></button>
@@ -270,7 +225,7 @@
         </article>
 
         <div class="project-grid">
-          <article class="project-card reveal" data-project data-category="engineering">
+          <article class="project-card" data-project data-category="engineering">
             <div class="project-art cashdesk-art" aria-hidden="true">
               <div class="art-topline">CAFÉ CASHBOOK / LKR <span><svg class="arrow-icon" viewBox="0 0 24 24" fill="none"><path d="M6 18 18 6M6 6h12v12" /></svg></span></div>
               <div class="cashdesk-window">
@@ -298,7 +253,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-project data-category="engineering ai">
+          <article class="project-card" data-project data-category="engineering ai">
             <div class="project-art civic-art" aria-hidden="true">
               <div class="art-topline">PUBLIC DATA / OPEN ACCESS <span><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span></div>
               <div class="civic-title">From PDFs.<br/>To perspective.</div>
@@ -310,7 +265,7 @@
               <div class="project-card-footer"><span>Python · FastAPI · SQLite · React</span><a href="https://github.com/kaan84k/Sri-Lanka-Anti-Corruption-Dashboard" target="_blank" rel="noreferrer" aria-label="View Anti-Corruption Dashboard source"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a></div>
             </div>
           </article>
-          <article class="project-card reveal" data-project data-category="engineering">
+          <article class="project-card" data-project data-category="engineering">
             <div class="project-art registry-art" aria-hidden="true"><div class="art-topline">DEVELOPER TOOLS / GO <span>⌘</span></div>
               <div class="registry-terminal"><span>~/my-project</span><p><b>$</b> varregistry init</p><p><b>$</b> varregistry add ENV staging</p><p><b>$</b> varregistry run -- app</p><small>One command. The right environment.</small></div>
             </div>
@@ -319,7 +274,7 @@
               <div class="project-card-footer"><span>Go · YAML · Vault · GitHub Actions</span><a href="https://github.com/kaan84k/VarRegistry" target="_blank" rel="noreferrer" aria-label="View VarRegistry source"><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a></div>
             </div>
           </article>
-          <article class="project-card reveal" data-project data-category="engineering education">
+          <article class="project-card" data-project data-category="engineering education">
             <div class="project-art exam-art" aria-hidden="true"><div class="art-topline">LEARNING TOOLS / CLOUD <span><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span></div><strong>Practice.<br/>Review. Repeat.</strong><div class="exam-steps"><span>01 Learn</span><span>02 Test</span><span>03 Improve</span></div></div>
             <div class="project-card-body"><div class="project-type">Education · React application</div><h3>AWS Practice Exam Console</h3>
               <p>An offline-capable practice interface with review, saved progress, and 23 question banks. Built on community question content credited to its upstream author.</p>
@@ -327,7 +282,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-project data-category="ai engineering">
+          <article class="project-card" data-project data-category="ai engineering">
             <div class="project-art kaan-art" aria-hidden="true">
               <div class="kaan-window">
                 <div class="kaan-header">
@@ -366,7 +321,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-project data-category="ai">
+          <article class="project-card" data-project data-category="ai">
             <div class="project-art rag-art" aria-hidden="true">
               <div class="search-pill">What happens in the story?</div>
               <div class="doc-stack"><i></i><i></i><i></i></div>
@@ -393,7 +348,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-delay="1" data-project data-category="ai engineering">
+          <article class="project-card" data-project data-category="ai engineering">
             <div class="project-art career-art" aria-hidden="true">
               <div class="terminal-bar"><i></i><i></i><i></i></div>
               <div class="career-score">
@@ -423,7 +378,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-project data-category="education engineering">
+          <article class="project-card" data-project data-category="education engineering">
             <div class="project-art dhamma-art" aria-hidden="true">
               <div class="dhamma-sun"></div>
               <div class="dhamma-title">
@@ -453,7 +408,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-delay="1" data-project data-category="ai">
+          <article class="project-card" data-project data-category="ai">
             <div class="project-art speech-art" aria-hidden="true">
               <div class="waveform">
                 <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
@@ -492,7 +447,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-project data-category="ai engineering">
+          <article class="project-card" data-project data-category="ai engineering">
             <div class="project-art dashboard-art" aria-hidden="true">
               <div class="dash-window">
                 <div class="dash-side"><i></i><i></i><i></i><i></i></div>
@@ -526,14 +481,10 @@
             </div>
           </article>
 
-          <article class="project-card project-more reveal" data-delay="1">
+          <article class="project-card project-more">
             <div class="project-card-body">
               <div class="project-type">More on GitHub</div>
-              <h3>Systems, experiments, and learning tools.</h3>
-              <p>
-                Explore work across web applications, automation, APIs,
-                educational software, and applied machine learning.
-              </p>
+              <h3>More projects and experiments.</h3>
               <a
                 class="button button-light"
                 href="https://github.com/kaan84k?tab=repositories"
@@ -547,9 +498,9 @@
       </section>
 
       <section class="capabilities section" id="capabilities">
-        <div class="section-heading reveal">
+        <div class="section-heading">
           <div>
-            <p class="section-index"><span></span> What I bring</p>
+            <p class="section-index">What I bring</p>
             <h2>Ideas to outcomes.</h2>
           </div>
           <p>
@@ -559,8 +510,7 @@
         </div>
 
         <div class="capability-list">
-          <article class="capability reveal">
-            <span class="capability-number">01</span>
+          <article class="capability">
             <div class="capability-icon">✦</div>
             <div>
               <h3>AI &amp; machine learning</h3>
@@ -573,8 +523,7 @@
               Python · TensorFlow · PyTorch · LangChain
             </div>
           </article>
-          <article class="capability reveal">
-            <span class="capability-number">02</span>
+          <article class="capability">
             <div class="capability-icon">⌘</div>
             <div>
               <h3>Full-stack products</h3>
@@ -587,8 +536,7 @@
               TypeScript · React · Next.js · Node.js · FastAPI
             </div>
           </article>
-          <article class="capability reveal">
-            <span class="capability-number">03</span>
+          <article class="capability">
             <div class="capability-icon">◫</div>
             <div>
               <h3>Computing education</h3>
@@ -605,17 +553,16 @@
       </section>
 
       <section class="experience section" id="experience">
-        <div class="experience-intro reveal">
-          <p class="section-index"><span></span> The journey so far</p>
+        <div class="experience-intro">
+          <p class="section-index">The journey so far</p>
           <h2>Technical depth.<br /><em>Practical perspective.</em></h2>
           <p>
             My path connects applied AI, software delivery, research, and
             teaching - a mix that keeps the work rigorous and understandable.
           </p>
         </div>
-        <div class="timeline reveal">
+        <div class="timeline">
           <article>
-            <span class="timeline-marker"></span>
             <div class="timeline-meta">
               <strong>Current role</strong><span>IES College International</span>
             </div>
@@ -628,7 +575,6 @@
             </div>
           </article>
           <article>
-            <span class="timeline-marker"></span>
             <div class="timeline-meta">
               <strong>Industry</strong><span>SLT Telecom PLC</span>
             </div>
@@ -641,7 +587,6 @@
             </div>
           </article>
           <article>
-            <span class="timeline-marker"></span>
             <div class="timeline-meta">
               <strong>Education</strong><span>SEUSL</span>
             </div>
@@ -657,9 +602,8 @@
       </section>
 
       <section class="contact section" id="contact">
-        <div class="contact-grid" aria-hidden="true"></div>
-        <div class="contact-copy reveal">
-          <p class="section-index"><span></span> Let’s build something useful</p>
+        <div class="contact-copy">
+          <p class="section-index">Let’s build something useful</p>
           <h2>Good work starts<br/>with <em>a conversation.</em></h2>
           <p>
             I’m interested in AI/ML, full-stack, educational technology, and
@@ -670,44 +614,44 @@
               href="https://www.linkedin.com/in/hewapathirana-kr/"
               target="_blank"
               rel="noreferrer"
-              ><span>LI</span><strong>LinkedIn</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
+              ><strong>LinkedIn</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
             >
             <a
               href="https://github.com/kaan84k"
               target="_blank"
               rel="noreferrer"
-              ><span>GH</span><strong>GitHub</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
+              ><strong>GitHub</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
             >
             <a
               href="https://medium.com/@kalanarandil"
               target="_blank"
               rel="noreferrer"
-              ><span>M</span><strong>Medium</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
+              ><strong>Medium</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
             >
             <a
               href="https://huggingface.co/kaan84"
               target="_blank"
               rel="noreferrer"
-              ><span>HF</span><strong>Hugging Face</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
+              ><strong>Hugging Face</strong><b><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></b></a
             >
           </nav>
         </div>
-        <div class="contact-monogram reveal" data-delay="1" aria-hidden="true">
+        <div class="contact-monogram" aria-hidden="true">
           <svg viewBox="0 0 160 160" fill="none"><path d="M30 130 130 30M30 30h100v100" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></svg>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="brand footer-brand">
+      <a class="brand footer-brand" href="#top">
         <span class="brand-mark">KH</span
         ><span class="brand-text">Kalana<small>Hewapathirana</small></span>
-      </div>
-      <p>Built with intention. Always learning.</p>
+      </a>
+      <a class="footer-link" href="#top">Back to top <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
       <p>© <span data-year></span> Kalana Hewapathirana</p>
     </footer>
 
-    <script src="site.js?v=20261116" defer></script>
+    <script src="site.js?v=20261204" defer></script>
     <script src="script.js?v=20261116" defer></script>
   </body>
 </html>
