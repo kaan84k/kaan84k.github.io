@@ -305,7 +305,7 @@ em { font-style: normal; }
   background: radial-gradient(ellipse at 16% 0%, #fa7845, transparent 68%), #3a180f;
   color: #fff6ee;
 }
-.portrait-shell img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.8) sepia(.26); }
+.portrait-shell img { width: 100%; height: 100%; object-fit: cover; }
 .portrait-shell figcaption {
   position: absolute;
   inset: auto 0 0;

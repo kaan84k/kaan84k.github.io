@@ -28,7 +28,8 @@ Alternatively, use `npx serve .` if Node.js is available.
 
 Fonts are included in `assets/fonts/` under their accompanying SIL Open Font
 Licenses (Fontsource packages, version 5.3.0). No external font request or build
-step is required. The About section uses the GitHub profile photo with a warm colour treatment and a monogram fallback.
+step is required. The About section uses a locally hosted WebP portrait with a
+monogram fallback.
 
 Visit `/lab/` on the same server to browse Learnova AI Lab. Shared theme, navigation,
 and footer behavior lives in `site.js`; portfolio filters and the AND-gate demo
