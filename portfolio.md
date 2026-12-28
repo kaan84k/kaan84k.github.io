@@ -12,6 +12,14 @@ A browser-based sandbox that lets learners build, wire, and simulate digital log
 
 [Visit](https://logic-lab-sigma.vercel.app/) · [Source](https://github.com/kaan84k/LogicLab)
 
+### SimpleMS
+
+[simplemsapp.com](https://simplemsapp.com/)
+
+### Learnova
+
+[learnova.zigmakids.com](https://learnova.zigmakids.com/)
+
 ### B&B CashDesk
 
 A café cashbook for daily income and expenses, cash reconciliation, bank and safe transfers, and cheque tracking. Role-based access separates staff data entry from owner reporting, with PDF and Excel exports.
