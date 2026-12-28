@@ -32,19 +32,52 @@
     </script>
     <link rel="stylesheet" href="styles.css?v=20261204-2" />
     <title>Kalana Hewapathirana - Portfolio</title>
+    <script src="agents.js" defer></script>
+    <link rel="alternate" type="text/markdown" href="/portfolio.md" />
+    <link rel="help" type="text/plain" href="/llms.txt" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Kalana Hewapathirana",
-        "jobTitle": "Software Developer and Computing Educator",
-        "alumniOf": "South Eastern University of Sri Lanka",
-        "url": "https://kaan84k.github.io/",
-        "sameAs": [
-          "https://github.com/kaan84k",
-          "https://www.linkedin.com/in/hewapathirana-kr/",
-          "https://medium.com/@kalanarandil",
-          "https://huggingface.co/kaan84"
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Kalana Hewapathirana",
+            "jobTitle": "Software Developer and Computing Educator",
+            "alumniOf": "South Eastern University of Sri Lanka",
+            "url": "https://kaan84k.github.io/",
+            "sameAs": [
+              "https://github.com/kaan84k",
+              "https://www.linkedin.com/in/hewapathirana-kr/",
+              "https://medium.com/@kalanarandil",
+              "https://huggingface.co/kaan84"
+            ],
+            "@id": "https://kaan84k.github.io/#person",
+            "image": "https://kaan84k.github.io/assets/kalana-portrait.webp",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "Professional inquiries",
+              "url": "https://www.linkedin.com/in/hewapathirana-kr/"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://kaan84k.github.io/#website",
+            "name": "Kalana Hewapathirana Portfolio",
+            "url": "https://kaan84k.github.io/",
+            "author": {
+              "@id": "https://kaan84k.github.io/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "url": "https://kaan84k.github.io/",
+            "mainEntity": {
+              "@id": "https://kaan84k.github.io/#person"
+            },
+            "isPartOf": {
+              "@id": "https://kaan84k.github.io/#website"
+            }
+          }
         ]
       }
     </script>
@@ -649,7 +682,7 @@
         ><span class="brand-text">Kalana<small>Hewapathirana</small></span>
       </a>
       <a class="footer-link" href="#top">Back to top <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
-      <p>© <span data-year></span> Kalana Hewapathirana</p>
+      <p><a href="/legal.html">Privacy &amp; licenses</a> · © <span data-year></span> Kalana Hewapathirana</p>
     </footer>
 
     <script src="site.js?v=20261204" defer></script>

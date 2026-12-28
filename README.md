@@ -69,3 +69,11 @@ can also be connected from the hero when required.
 ## License
 
 Personal portfolio source. Content and identity remain the property of Kalana Hewapathirana.
+
+## AI discovery
+
+Publish the static files as usual on GitHub Pages. Keep portfolio.md, lab/lab.md and llms.txt in sync with the HTML. Update sitemap.xml dates when a page changes meaningfully. The crawler signals allow search and AI input and leave training unspecified.
+
+For a Node 22+ deployment run `node server.mjs` (defaults to http://127.0.0.1:8080). Set PUBLIC_ORIGIN to the public HTTPS origin behind your reverse proxy and set HOST and PORT as needed. Forward Accept and respect Vary. Update the canonical URLs, discovery files and hosting disclosure if moving domains.
+
+Only the Node server provides Accept-based Markdown, HTTP Link headers, the discovery card at /.well-known/mcp/server-card.json and the read-only MCP endpoint at /mcp. GitHub Pages serves direct Markdown links and supports the browser tools in WebMCP-enabled browsers.

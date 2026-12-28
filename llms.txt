@@ -1,0 +1,14 @@
+# Kalana Hewapathirana
+
+> Sri Lanka-based software developer and computing educator working on AI, full-stack applications and interactive learning.
+
+## Portfolio
+
+- [Portfolio in Markdown](https://kaan84k.github.io/portfolio.md): Background, projects and professional profiles.
+- [Selected work](https://kaan84k.github.io/#work): Project descriptions, demos and source links.
+- [Learnova AI Lab](https://kaan84k.github.io/lab/lab.md): Interactive learning tools.
+- [Contact](https://kaan84k.github.io/#contact): Professional opportunities and collaborations.
+
+## Optional
+
+- [Site information](https://kaan84k.github.io/legal.html): Hosting, privacy and attribution.
