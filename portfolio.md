@@ -6,19 +6,23 @@ I’m a software developer and computing educator based in Sri Lanka. I build AI
 
 ## Projects
 
+### SimpleMS
+
+SimpleMS brings counter sales and wholesale orders into one system. Staff can record payments and check stock, while managers track expenses, plan production and run payroll across locations.
+
+[Visit SimpleMS](https://simplemsapp.com/)
+
+### Learnova CodeQuest
+
+Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.
+
+[Try CodeQuest](https://learnova.zigmakids.com/)
+
 ### LogicLab
 
 A browser-based sandbox that lets learners build, wire, and simulate digital logic circuits in real time - with truth tables, undo history, sharing, and accessibility built into the core experience. Interactive AND gate 1 AND 1 = 1 · Both inputs are on. Try it: tap A or B to change the signal.
 
 [Visit](https://logic-lab-sigma.vercel.app/) · [Source](https://github.com/kaan84k/LogicLab)
-
-### SimpleMS
-
-[simplemsapp.com](https://simplemsapp.com/)
-
-### Learnova
-
-[learnova.zigmakids.com](https://learnova.zigmakids.com/)
 
 ### B&B CashDesk
 

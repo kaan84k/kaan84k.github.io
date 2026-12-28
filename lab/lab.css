@@ -89,7 +89,5 @@
   .lab-next { flex-wrap: wrap; }
 }
 
-.learnova-preview {
-  background: linear-gradient(#180d29aa, #180d29cc), url("../assets/lab-hero.webp") center / cover;
-}
-.learnova-preview img { box-sizing: border-box; padding: 0 13%; object-fit: contain; }
+.learnova-preview { background: #e4f9f2; }
+.learnova-preview img { box-sizing: border-box; padding: 0 10%; object-fit: contain; }
