@@ -22,6 +22,10 @@ Make the internet’s invisible exchanges visible. Follow animated packet journe
 
 [Visit](https://protocol-explorer-rust.vercel.app/) · [Source](https://github.com/kaan84k/Protocol-Explorer)
 
+### Learnova
+
+[Open Learnova on Zigma Kids](https://learnova.zigmakids.com/)
+
 ## Contact
 
 [GitHub](https://github.com/kaan84k) · [LinkedIn](https://www.linkedin.com/in/hewapathirana-kr/) · [Medium](https://medium.com/@kalanarandil) · [Hugging Face](https://huggingface.co/kaan84)
