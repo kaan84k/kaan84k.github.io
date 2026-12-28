@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#100e24" />
     <meta
       property="og:title"
-      content="Kalana Hewapathirana - AI/ML &amp; Full-Stack Developer"
+      content="Kalana Hewapathirana - AI/ML Engineer, Full-Stack Developer and Educator"
     />
     <meta
       property="og:description"
@@ -30,7 +30,7 @@
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch (_) {}
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261228-4" />
+    <link rel="stylesheet" href="styles.css?v=20261228-5" />
     <title>Kalana Hewapathirana - Portfolio</title>
     <script src="agents.js" defer></script>
     <link rel="alternate" type="text/markdown" href="/portfolio.md" />
@@ -42,7 +42,7 @@
           {
             "@type": "Person",
             "name": "Kalana Hewapathirana",
-            "jobTitle": "Software Developer and Computing Educator",
+            "jobTitle": "AI/ML Engineer, Full-Stack Developer and Educator",
             "alumniOf": "South Eastern University of Sri Lanka",
             "url": "https://kaan84k.github.io/",
             "sameAs": [
@@ -132,12 +132,15 @@
         <div class="hero-content">
           <div class="hero-copy">
             <p class="hero-kicker">Hey, I’m Kalana Hewapathirana</p>
-            <h1 id="portfolio-title">Developer.<br />Educator.</h1>
+            <h1 id="portfolio-title">AI/ML Engineer.<br />Full-Stack Developer.<br />Educator.</h1>
+            <div class="hero-actions">
+              <a class="button button-light" href="#work">Explore my work <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
+              <a class="button button-primary" href="Kalana-Hewapathirana-CV.pdf" download>Download CV <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" /></svg></a>
+            </div>
           </div>
           <div class="hero-summary">
-            <p class="hero-statement">Practical AI. Thoughtful code. Human impact.</p>
-            <p>I build AI tools, web products, and hands-on learning experiences from Sri Lanka.</p>
-            <a class="button button-light" href="#work">Explore my work <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
+            <p class="hero-statement">Based in Sri Lanka.</p>
+            <p>I build AI tools and business software, and teach students to code through hands-on projects.</p>
           </div>
         </div>
         <nav class="hero-topics" aria-label="Areas of work">
@@ -196,7 +199,8 @@
             <h2>Selected work<span class="heading-dot">.</span></h2>
           </div>
           <p>
-            Business software, applied AI, public data tools and interactive learning experiences.
+            Business software, applied AI, public data tools and interactive learning experiences.<br />
+            <a class="study-link" href="case-studies.html">Explore all five case studies →</a>
           </p>
         </div>
 
@@ -215,7 +219,10 @@
             <h3 id="simplems-title">Can we fill the wholesale order?</h3>
             <p>Imagine a café calling a bakery during the morning rush. It needs 80 loaves. The baker made 120, but the team has already sold 48 at the counter.</p>
             <p>SimpleMS brings counter sales and wholesale orders together. Staff can check the stock before promising a delivery. With 72 loaves left, the baker only needs to bake eight more.</p>
-            <a class="button button-primary" href="https://simplemsapp.com/" target="_blank" rel="noreferrer">Visit SimpleMS <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+            <div class="story-actions">
+              <a class="button button-primary" href="https://simplemsapp.com/" target="_blank" rel="noreferrer">Visit SimpleMS <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+              <a class="study-link" href="case-studies.html#simplems" aria-label="Read the SimpleMS case study">Read case study →</a>
+            </div>
           </div>
           <div class="story-visual">
             <figure class="order-ticket">
@@ -236,15 +243,16 @@
         </article>
 
         <article class="product-feature" data-project data-category="education engineering">
-          <a href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer">
-            <div class="product-logo"><img src="assets/branding/codequest-by-zigma-kids.svg" alt="" /></div>
-            <div class="product-details">
-              <span class="project-type">Computing education</span>
-              <h3>Learnova CodeQuest</h3>
-              <p>Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.</p>
-              <span class="product-action">Try CodeQuest <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
+          <div class="product-logo"><img src="assets/branding/codequest-by-zigma-kids.svg" alt="" /></div>
+          <div class="product-details">
+            <span class="project-type">Computing education</span>
+            <h3>Learnova CodeQuest</h3>
+            <p>Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.</p>
+            <div class="project-links">
+              <a class="product-action" href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer">Try CodeQuest <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+              <a class="study-link" href="case-studies.html#codequest" aria-label="Read the CodeQuest case study">Read case study →</a>
             </div>
-          </a>
+          </div>
         </article>
         <article class="feature-project project-logic" data-project data-category="education engineering">
           <div class="project-copy">
@@ -262,6 +270,7 @@
               <li>Zero runtime dependencies</li>
             </ul>
             <div class="project-links">
+              <a class="study-link" href="case-studies.html#logiclab" aria-label="Read the LogicLab case study">Read case study →</a>
               <a
                 href="https://logic-lab-sigma.vercel.app/"
                 target="_blank"
@@ -314,6 +323,7 @@
               <div class="project-type">Finance tools · Full-stack application</div>
               <h3>B&amp;B CashDesk</h3>
               <p>A café cashbook for daily income and expenses, cash reconciliation, bank and safe transfers, and cheque tracking. Role-based access separates staff data entry from owner reporting, with PDF and Excel exports.</p>
+              <a class="study-link" href="case-studies.html#cashdesk" aria-label="Read the B&amp;B CashDesk case study">Read case study →</a>
               <div class="project-card-footer">
                 <span>React · TypeScript · Supabase · Vite</span>
                 <div class="project-card-links">
@@ -406,6 +416,7 @@
                 embeddings in ChromaDB, and uses Gemini to answer grounded
                 questions from a CLI.
               </p>
+              <a class="study-link" href="case-studies.html#mini-rag" aria-label="Read the Mini RAG System case study">Read case study →</a>
               <div class="project-card-footer">
                 <span>Python · ChromaDB · Gemini</span
                 ><a

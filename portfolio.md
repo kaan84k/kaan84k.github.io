@@ -1,6 +1,8 @@
 # Kalana Hewapathirana
 
-I’m a software developer and computing educator based in Sri Lanka. I build AI and full-stack applications and teach computing. I studied computer science at South Eastern University of Sri Lanka.
+I’m an AI/ML engineer, full-stack developer and educator based in Sri Lanka. I build AI and full-stack applications and teach computing. I studied computer science at South Eastern University of Sri Lanka.
+
+[Download CV (PDF)](https://kaan84k.github.io/Kalana-Hewapathirana-CV.pdf) · [Project case studies](https://kaan84k.github.io/case-studies.html)
 
 [Experience](https://kaan84k.github.io/#experience) · [Learnova AI Lab](https://kaan84k.github.io/lab/)
 

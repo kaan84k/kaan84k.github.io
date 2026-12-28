@@ -4,6 +4,7 @@
 
 ## Portfolio
 
+- [Download CV (PDF)](https://kaan84k.github.io/Kalana-Hewapathirana-CV.pdf) · [Project case studies](https://kaan84k.github.io/case-studies.html)
 - [Portfolio in Markdown](https://kaan84k.github.io/portfolio.md): Background, projects and professional profiles.
 - [SimpleMS project story](https://kaan84k.github.io/#simplems) follows a bakery from counter sales to production planning.
 - [Selected work](https://kaan84k.github.io/#work): Project descriptions, demos and source links.

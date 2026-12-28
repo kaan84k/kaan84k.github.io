@@ -65,8 +65,7 @@ Vision: To make learning accessible, engaging, and practical for every learner.
 - Sinhala Speech-to-Text
 - SLT Bug Analytics Dashboard
 
-Update the project selections and copy as the portfolio evolves. A résumé PDF
-can also be connected from the hero when required.
+Update the project selections and copy as the portfolio evolves. The hero downloads `Kalana-Hewapathirana-CV.pdf`. The five project links in the PDF use the section IDs in `case-studies.html`.
 
 ## License
 

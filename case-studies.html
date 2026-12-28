@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Five project case studies by Kalana Hewapathirana, covering retail software, AI retrieval and computing education." />
+    <meta name="theme-color" content="#100e24" />
+    <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
+    <link rel="canonical" href="https://kaan84k.github.io/case-studies.html" />
+    <title>Project case studies | Kalana Hewapathirana</title>
+    <script>
+      document.documentElement.classList.add('js');
+      try { const theme = localStorage.getItem('portfolio-theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="styles.css?v=20261228-5" />
+    <link rel="stylesheet" href="studies.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" data-header>
+      <a class="brand" href="./#top" aria-label="Kalana Hewapathirana - Home">
+        <span class="brand-mark">KH</span>
+        <span class="brand-text">Kalana<small>Hewapathirana</small></span>
+      </a>
+
+      <nav id="main-navigation" class="nav" aria-label="Main navigation" data-nav>
+        <a href="./#about">About</a>
+        <a href="./#work">Work</a>
+        <a href="lab/">Learnova AI Lab</a>
+        <a href="./#capabilities">Capabilities</a>
+        <a href="./#experience">Experience</a>
+        <a class="nav-contact" href="./#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-button"
+          type="button"
+          data-theme-toggle
+          aria-label="Switch colour theme"
+        >
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.5"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            ></path>
+          </svg>
+        </button>
+        <a class="button button-light header-contact" href="./#contact">Get in touch <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+        <button
+          class="menu-button"
+          type="button"
+          data-menu-toggle
+          aria-controls="main-navigation" aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" class="studies">
+      <div class="contents">
+        <p class="section-index">Selected work</p>
+        <h1>Project case studies<span class="heading-dot">.</span></h1>
+        <nav aria-label="Case studies">
+          <a href="#simplems"><span>01</span> SimpleMS</a>
+          <a href="#mini-rag"><span>02</span> Mini RAG System</a>
+          <a href="#cashdesk"><span>03</span> B&amp;B CashDesk</a>
+          <a href="#logiclab"><span>04</span> LogicLab</a>
+          <a href="#codequest"><span>05</span> Learnova CodeQuest</a>
+        </nav>
+        <a class="study-link" href="./#work">← Back to all projects</a>
+      </div>
+      <div class="stories">
+        <article id="simplems" aria-labelledby="simplems-title">
+          <p class="section-index">01 / Retail and wholesale</p>
+          <h2 id="simplems-title">SimpleMS</h2>
+          <h3>Can the bakery promise a delivery?</h3>
+          <p>A café wants 80 loaves. The bakery made 120 this morning, but counter customers have already bought 48. A production total alone gives the wrong answer to the café.</p>
+          <h3>Design decision</h3>
+          <p>SimpleMS puts counter sales and wholesale orders in the same workflow. Staff can check stock before confirming an order, while the production team can plan the next batch. In the portfolio demo I separated the stock on hand from the quantity requested so that changing the order never changes the starting inventory.</p>
+          <aside><span>Bakery example</span>120 baked − 48 sold = 72 in stock</aside>
+          <h3>Challenge</h3>
+          <p>A negative stock figure is easy to misread during a rush. The calculator shows how many loaves to bake if the bakery is short, or how many will remain if it has enough. At exactly 72 loaves it confirms that the order uses all remaining stock.</p>
+          <h3>Outcome</h3>
+          <p>In this illustrative example, the bakery needs eight more loaves. Change the order to 60 in the demo and the same calculation shows 12 loaves left for the counter.</p>
+          <div class="project-links">
+            <a class="study-link" href="./#simplems">Try the order calculator →</a>
+            <a href="https://simplemsapp.com/">Visit SimpleMS →</a>
+          </div>
+        </article>
+        <article id="mini-rag" aria-labelledby="mini-rag-title">
+          <p class="section-index">02 / Python · ChromaDB · Gemini</p>
+          <h2 id="mini-rag-title">Mini RAG System</h2>
+          <h3>Which passage supports the answer?</h3>
+          <p>A reader may remember a scene without remembering the movie title. Searching for an exact phrase can miss a paraphrase, and a fluent answer alone gives the reader little to check.</p>
+          <h3>Design decision</h3>
+          <p>I indexed 500 movie plots in ChromaDB, splitting each plot into passages of roughly 300 words. Each passage keeps the film title and a chunk ID. A sentence embedding model finds passages similar to the question, then Gemini receives the question and the retrieved text.</p>
+          <aside><span>Inspect the evidence</span>--top_k 3 --show_contexts</aside>
+          <h3>Challenge</h3>
+          <p>A scene can straddle a passage boundary. Retrieving more passages can recover missing context, but it can also introduce scenes from other films. I exposed the number of matches as a command-line option so readers can compare the evidence at different settings.</p>
+          <h3>Outcome</h3>
+          <p>The command-line tool can show the text behind its answer. If a key detail is missing, the reader can inspect which passages were retrieved before deciding whether to trust the response.</p>
+          <div class="project-links">
+            <a class="study-link" href="https://github.com/kaan84k/Mini-RAG-System-Movie-Plots">View source →</a>
+            <a href="./#work">All projects →</a>
+          </div>
+        </article>
+        <article id="cashdesk" aria-labelledby="cashdesk-title">
+          <p class="section-index">03 / React · TypeScript · Supabase</p>
+          <h2 id="cashdesk-title">B&amp;B CashDesk</h2>
+          <h3>Where did the cash go?</h3>
+          <p>A supplier can drop off goods and collect only part of the payment. Treating the whole delivery as a cash expense would make the drawer look short at closing time.</p>
+          <h3>Design decision</h3>
+          <p>I kept the purchase and its payments separate. Each payment creates a linked expense, so the cashbook reflects what actually left the drawer. A bank deposit or a transfer to the safe also changes the drawer balance, but belongs in a separate transfer record.</p>
+          <aside><span>Example purchase</span>LKR 5,000 delivered · LKR 2,000 paid · LKR 3,000 due</aside>
+          <h3>Challenge</h3>
+          <p>The person accepting a delivery needs to enter it without gaining access to financial history. Supabase database permissions limit supplier-entry staff to new records and reserve later payments and reports for managers and owners.</p>
+          <h3>Outcome</h3>
+          <p>At closing time the owner can compare expected cash with the physical count. The system keeps any difference and an explanatory note, and exports reports to PDF or Excel.</p>
+          <div class="project-links">
+            <a class="study-link" href="https://band-b-cash-desk.vercel.app/">Open CashDesk →</a>
+            <a href="https://github.com/kaan84k/BandB-CashDesk">View source →</a>
+          </div>
+        </article>
+        <article id="logiclab" aria-labelledby="logiclab-title">
+          <p class="section-index">04 / TypeScript · Canvas API</p>
+          <h2 id="logiclab-title">LogicLab</h2>
+          <h3>What happens when a wire loops back?</h3>
+          <p>A truth table lists the output for each input combination. Students also want to see how a change travels from a switch through several gates to an LED.</p>
+          <h3>Design decision</h3>
+          <p>I separated the TypeScript simulation engine from the canvas. The engine owns gates, pins and wires. The view handles drawing and user input. That separation makes it possible to test circuit behaviour without opening a browser.</p>
+          <aside><span>AND gate example</span>1 AND 1 = 1   ·   1 AND 0 = 0</aside>
+          <h3>Challenge</h3>
+          <p>Some feedback loops never settle. The engine repeatedly evaluates the circuit until values stop changing and detects oscillation in unstable loops. A separate history module keeps snapshots so a student can undo a wiring change.</p>
+          <h3>Outcome</h3>
+          <p>Students can build a circuit, flip a switch and compare the LEDs with a generated truth table. They can share the circuit through a URL, and keyboard controls and a screen-reader outline provide another way to work with it.</p>
+          <div class="project-links">
+            <a class="study-link" href="https://logic-lab-sigma.vercel.app/">Open LogicLab →</a>
+            <a href="https://github.com/kaan84k/LogicLab">View source →</a>
+          </div>
+        </article>
+        <article id="codequest" aria-labelledby="codequest-title">
+          <p class="section-index">05 / Computing education · Python</p>
+          <h2 id="codequest-title">Learnova CodeQuest</h2>
+          <h3>How does a block become Python?</h3>
+          <p>Students can assemble a working block program and still struggle to write the same logic in Python. A loop is an especially tricky transition because the shape of a block becomes indentation in text.</p>
+          <h3>Design decision</h3>
+          <p>I paired the block workspace with matching pseudocode and Python views in the browser. Students can follow one program through all three representations and run it without installing a local development environment.</p>
+          <aside><span>Example loop</span>Repeat 3 times → for i in range(3):</aside>
+          <h3>Challenge</h3>
+          <p>Introducing new syntax and a new algorithm at once makes a mistake hard to diagnose. In a counting exercise, a learner can change just the repeat count, predict the output and compare the Python loop with the blocks.</p>
+          <h3>Outcome</h3>
+          <p>The result is a sequence of 16 tutorials and two Grade 9 extensions. Learners can run their programs, check their work and revisit the equivalent text while the block structure is still visible.</p>
+          <div class="project-links">
+            <a class="study-link" href="https://learnova.zigmakids.com/">Try CodeQuest →</a>
+            <a href="lab/">Explore Learnova →</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="footer">
+      <a class="brand footer-brand" href="./">
+        <span class="brand-mark">KH</span
+        ><span class="brand-text">Kalana<small>Hewapathirana</small></span>
+      </a>
+      <a class="footer-link" href="#top">Back to top <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+      <p><a href="/legal.html">Privacy &amp; licenses</a> · © <span data-year></span> Kalana Hewapathirana</p>
+    </footer>
+
+    <script src="site.js?v=20261228-4" defer></script>
+  </body>
+</html>

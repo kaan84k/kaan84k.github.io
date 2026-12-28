@@ -6,10 +6,10 @@ import { extname } from 'node:path';
 const origin = new URL(process.env.PUBLIC_ORIGIN || 'http://localhost:8080').origin;
 const read = path => readFileSync(new URL('.' + path, import.meta.url));
 const pages = new Map([['/index.html','/portfolio.md'], ['/lab/index.html','/lab/lab.md']]);
-const files = new Set([...pages.keys(), ...pages.values(), '/legal.html', '/robots.txt',
+const files = new Set([...pages.keys(), ...pages.values(), '/legal.html', '/case-studies.html', '/Kalana-Hewapathirana-CV.pdf', '/robots.txt',
   '/llms.txt', '/sitemap.xml', '/favicon.svg', '/site.js', '/script.js', '/agents.js',
-  '/styles.css', '/lab/favicon.svg', '/lab/lab.css']);
-const types = { '.html':'text/html', '.md':'text/markdown', '.txt':'text/plain',
+  '/styles.css', '/studies.css', '/lab/favicon.svg', '/lab/lab.css']);
+const types = { '.pdf':'application/pdf', '.html':'text/html', '.md':'text/markdown', '.txt':'text/plain',
   '.css':'text/css', '.js':'text/javascript', '.xml':'application/xml',
   '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.jpg':'image/jpeg', '.woff2':'font/woff2' };
 
