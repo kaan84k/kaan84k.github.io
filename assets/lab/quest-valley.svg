@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 74" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <defs>
+    <path id="pine" d="M4 0h2v3h1v2h1v2H7v1h1v2h1v2H8v1h1v2h1v2H6v3H4v-3H0v-2h1v-2h1v-1H1v-2h1V8h1V7H2V5h1V3h1z"/>
+    <path id="grove" d="M0 0h3v2h2v3h2v2h1v3H0z"/>
+    <path id="flower" d="M1 0h1v1h1v1H2v1H1V2H0V1h1z"/>
+    <path id="grass" d="M0 0h1v1h1v1h1V0h1v2h1V1h1v2H1V2H0z"/>
+  </defs>
+  <path fill="#d7efe3" d="M0 31h6v4h4v4h5v4h4v4h5v4h5v4h6v4h5v3h8v3h14v-3h8v-2h13v-4h10v-3h7v-3h8v3h8v4h11v3h10v3h8v-4h9v-4h7v-4h5v-3h5v-4h4v-3h5v-4h6v5h4v4h5v4h6v3h6v4h10v4h13v3h19v-3h15v-5h21v-3h18v-3h9v-5h8v-3h15v4h10v5h9v-4h4v-6h6v-4h5v-5h5v-5h4v-4h4v-4h6v3h4v4h4v4h5v4h8v39H0z"/>
+  <path fill="#b9e5d2" d="M0 44h8v3h4v3h5v5h9v3h7v3h9v4h7v4h63v-2h13v-3h11v-2h8v-3h13v-3h7v3h10v3h7v3h13v3h13v-4h13v-3h12v-3h17v3h14v5h53v-4h14v-4h8v-4h12v-4h10v-3h8v-4h7v-3h8v-4h5v-4h7v-3h5v45H0z"/>
+  <g fill="#9bdac0">
+    <use href="#pine" x="1" y="38"/><use href="#pine" x="13" y="47"/><use href="#pine" x="22" y="50"/>
+    <use href="#pine" x="364" y="42"/><use href="#pine" x="373" y="38"/><use href="#pine" x="390" y="31"/>
+    <path d="M0 51h9v4h8v4h10v3h9v3h8v3h8v2h16v2h9v2H0zM400 46h-11v3h-8v4h-10v2h-7v4h-9v4h-17v3h-12v4h-19v2h-16v2h109z"/>
+  </g>
+  <g fill="#66bea0">
+    <use href="#pine" transform="translate(0 31) scale(1.65)"/><use href="#pine" x="18" y="53"/>
+    <use href="#pine" transform="translate(379 29) scale(1.75)"/><use href="#pine" transform="translate(368 42) scale(1.3)"/>
+    <path d="M0 56h14v4h6v3h11v4h8v3h13v2h9v2H0zM400 50h-7v4h-10v4h-7v3h-10v4h-12v3h-9v3h-19v3h74z"/>
+  </g>
+  <g fill="#339579">
+    <path d="M0 63h12v3h10v3h9v3h13v2H0zM400 61h-9v3h-10v3h-13v4h-12v3h44z"/>
+    <use href="#grass" x="10" y="63"/><use href="#grass" x="30" y="69"/><use href="#grass" x="376" y="65"/>
+    <use href="#pine" transform="translate(390 39) scale(1.65)"/>
+  </g>
+  <g fill="#ffcc56"><use href="#flower" x="8" y="65"/><use href="#flower" x="24" y="69"/><use href="#flower" x="386" y="63"/><use href="#flower" x="369" y="70"/></g>
+  <g fill="white"><use href="#flower" x="14" y="68"/><use href="#flower" x="382" y="68"/></g>
+</svg>

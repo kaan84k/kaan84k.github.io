@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="An educational platform creating AI-powered tools and interactive experiences to make complex concepts easier to understand." />
-    <meta name="theme-color" content="#121110" />
+    <meta name="description" content="Learn Python with CodeQuest, then explore digital devices, logic circuits and networks in Learnova AI Lab." />
+    <meta name="theme-color" content="#091e20" />
     <meta property="og:title" content="Learnova AI Lab" />
-    <meta property="og:description" content="Explore. Interact. Understand. An educational platform creating AI-powered tools and interactive experiences to make complex concepts easier to understand." />
+    <meta property="og:description" content="Learn Python with CodeQuest, then explore digital devices, logic circuits and networks in Learnova AI Lab." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kaan84k.github.io/lab/" />
-    <meta property="og:image" content="https://kaan84k.github.io/assets/lab/digital-village-3d.jpg" />
+    <meta property="og:image" content="https://kaan84k.github.io/assets/lab/quest-hero.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preload" href="../assets/lab-hero.webp" as="image" />
+    <link rel="preload" href="../assets/lab/quest-hero.png" as="image" />
     <link rel="canonical" href="https://kaan84k.github.io/lab/" />
     <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
     <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -23,8 +23,8 @@
       } catch (_) {}
     </script>
     <link rel="stylesheet" href="../styles.css?v=20261204-2" />
-    <link rel="stylesheet" href="lab.css?v=20261228-2" />
-    <title>Learnova AI Lab - Explore. Interact. Understand.</title>
+    <link rel="stylesheet" href="lab.css?v=20261228-3" />
+    <title>Learnova AI Lab | Learn Python with CodeQuest</title>
     <link rel="alternate" type="text/markdown" href="/lab/lab.md" />
     <link rel="help" type="text/plain" href="/llms.txt" />
     <script type="application/ld+json">
@@ -46,7 +46,7 @@
       }
     </script>
   </head>
-  <body>
+  <body data-dark-color="#091e20" data-light-color="#f3fbf8">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <a class="brand" href="./" aria-label="Learnova AI Lab - Home">
@@ -56,10 +56,9 @@
 
       <nav id="main-navigation" class="nav" aria-label="Main navigation" data-nav>
         <a href="../">Portfolio</a>
-        <a href="../#work">Work</a>
-        <a href="./" aria-current="page">Learnova AI Lab</a>
-        <a href="../#capabilities">Capabilities</a>
-        <a href="../#experience">Experience</a>
+        <a href="#learnova">CodeQuest</a>
+        <a href="#lesson">Try a lesson</a>
+        <a href="#experiments">Experiments</a>
         <a class="nav-contact" href="../#contact">Contact</a>
       </nav>
 
@@ -91,35 +90,52 @@
     </header>
 
     <main id="main" class="lab-main">
-      <section class="hero-banner lab-hero" id="top" aria-labelledby="lab-title">
-        <div class="hero-content">
-          <div class="hero-copy">
-            <p class="hero-kicker">An independent learning platform</p>
-            <h1 id="lab-title">Learnova<br />AI Lab.</h1>
+      <section class="quest" id="learnova" aria-labelledby="lab-title">
+        <div class="quest-inner" id="top">
+          <div>
+            <p class="quest-label">Learnova AI Lab &nbsp; / &nbsp; Zigma Kids</p>
+            <h1 id="lab-title">Code<span>Quest</span></h1>
+            <h2>From blocks to Python.</h2>
+            <p class="quest-summary">Snap blocks together, see the Python they create and run your first program. CodeQuest helps lower secondary students learn to code right in the browser.</p>
+            <div class="quest-actions">
+              <a class="button button-primary" href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer">Open CodeQuest <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+              <a href="#lesson">Try a lesson ↓</a>
+            </div>
           </div>
-          <div class="hero-summary">
-            <p class="hero-statement">Explore. Interact. Understand.</p>
-            <p>AI-powered tools and interactive experiences that make complex concepts easier to understand.</p>
-            <a class="button button-light" href="#experiments">Explore the experiments <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>
-          </div>
+          <img src="../assets/lab/quest-hero.png" width="944" height="528" alt="CodeQuest’s pixel robot surrounded by code blocks and a graduation cap" />
         </div>
-        <nav class="hero-topics" aria-label="Learning experiments">
-          <a href="#village-title">Digital Village 3D <span>Explore digital devices</span></a>
-          <a href="#logiclab-title">LogicLab <span>Build a digital circuit</span></a>
-          <a href="#protocol-title">Protocol Explorer <span>Follow a network packet</span></a>
-        </nav>
       </section>
 
-      <aside class="lab-vision" aria-labelledby="lab-vision-title">
-        <h2 class="section-index" id="lab-vision-title">Our vision</h2>
-        <p>To make learning accessible, engaging, and practical for every learner.</p>
-      </aside>
+      <section class="lesson section" id="lesson" aria-labelledby="lesson-title">
+        <div>
+          <img src="../assets/branding/codequest-by-zigma-kids.svg" width="1932" height="538" alt="Learnova CodeQuest by Zigma Kids" />
+          <h2 id="lesson-title">Make the robot say hello.</h2>
+          <p>In Python, <code>print()</code> displays a message. Change the name in this example and watch the greeting update.</p>
+          <p>Across 16 tutorials and two Grade 9 extensions, students compare blocks, pseudocode and Python, then check their own solutions.</p>
+        </div>
+        <div class="example">
+          <label for="student">Name in the greeting</label>
+          <input id="student" value="Nova" maxlength="24" autocomplete="off" />
+          <p>Python</p>
+          <code>print(<span id="message">"Hello, Nova!"</span>)</code>
+          <p>Output</p>
+          <output for="student" id="greeting">Hello, Nova!</output>
+        </div>
+      </section>
+      <script>
+        const student = document.getElementById('student');
+        student.addEventListener('input', () => {
+          const greeting = 'Hello, ' + (student.value.trim() || 'world') + '!';
+          document.getElementById('message').textContent = JSON.stringify(greeting);
+          document.getElementById('greeting').textContent = greeting;
+        });
+      </script>
 
       <section class="lab-experiments section" id="experiments" aria-labelledby="experiments-title">
         <div class="section-heading">
           <div>
-            <p class="section-index">The experiments</p>
-            <h2 id="experiments-title">Learning, brought to life<span class="heading-dot">.</span></h2>
+            <p class="section-index">Explore the lab</p>
+            <h2 id="experiments-title">More experiments<span class="heading-dot">.</span></h2>
           </div>
           <p>Explore a digital village, build logic circuits, and follow the packets behind everyday connections.</p>
         </div>
@@ -197,22 +213,6 @@
             </div>
           </article>
 
-          <article class="lab-experiment" id="learnova" aria-labelledby="learnova-title">
-            <div class="lab-experiment-visual">
-              <a class="lab-preview-link learnova-preview" href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer" aria-label="Open Learnova CodeQuest on Zigma Kids in a new tab">
-                <img src="../assets/branding/codequest-by-zigma-kids.svg" width="1932" height="538" alt="Learnova CodeQuest by Zigma Kids" loading="lazy" />
-              </a>
-            </div>
-            <div class="lab-experiment-copy">
-              <p class="section-index">Zigma Kids</p>
-              <h3 id="learnova-title">Learnova <span>CodeQuest</span></h3>
-              <p>Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.</p>
-              <div class="lab-experiment-actions">
-                <a class="button button-primary" href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer">Open Learnova CodeQuest <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
-              </div>
-              <p class="lab-stack">PYTHON / BLOCK PROGRAMMING</p>
-            </div>
-          </article>
         </div>
         <p class="lab-content-note">Digital Village uses original, specification-aligned revision notes and practice questions. It is an independent learning experiment, not an official Pearson resource.</p>
       </section>
@@ -221,9 +221,9 @@
         <div class="section-heading">
           <div>
             <p class="section-index">How we build</p>
-            <h2 id="lab-approach-title">Technology that makes room for curiosity.</h2>
+            <h2 id="lab-approach-title">How I design a lesson.</h2>
           </div>
-          <p>AI helps me build and iterate. My perspective as a computing educator shapes what gets built: tools that make a topic easier to explore, understand, and remember.</p>
+          <p>I start with a question from the classroom. In CodeQuest, it’s how to help students move from arranging blocks to writing the same instructions in Python.</p>
         </div>
         <div class="capability-list lab-principles">
           <article class="capability"><h3>Explore an idea.</h3><p>Make abstract topics tangible through worlds, visual explanations, and hands-on interaction.</p></article>
@@ -246,6 +246,6 @@
       <p><a href="/legal.html">Privacy &amp; licenses</a> · © <span data-year></span> Kalana Hewapathirana</p>
     </footer>
 
-    <script src="../site.js?v=20261204" defer></script>
+    <script src="../site.js?v=20261228" defer></script>
   </body>
 </html>

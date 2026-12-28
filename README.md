@@ -9,7 +9,7 @@ A responsive, accessible portfolio presenting Kalana's work across AI/ML, full-s
 - Responsive dark/light design
 - Project filters for AI/ML, engineering, and education
 - Interactive AND-gate demo inspired by LogicLab
-- Learnova AI Lab at `/lab/`, a responsive two-column showcase of Digital Village 3D, LogicLab, Protocol Explorer, and Learnova CodeQuest
+- Learnova AI Lab at `/lab/`, a featured CodeQuest lesson followed by Digital Village 3D, LogicLab and Protocol Explorer
 - Self-hosted DM Sans body text and Space Grotesk headings, responsive mobile navigation, and light/dark themes
 - Content remains visible without JavaScript; preference storage is optional
 - No build step or runtime dependency

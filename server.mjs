@@ -11,7 +11,7 @@ const files = new Set([...pages.keys(), ...pages.values(), '/legal.html', '/robo
   '/styles.css', '/lab/favicon.svg', '/lab/lab.css']);
 const types = { '.html':'text/html', '.md':'text/markdown', '.txt':'text/plain',
   '.css':'text/css', '.js':'text/javascript', '.xml':'application/xml',
-  '.svg':'image/svg+xml', '.webp':'image/webp', '.jpg':'image/jpeg', '.woff2':'font/woff2' };
+  '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.jpg':'image/jpeg', '.woff2':'font/woff2' };
 
 const serverInfo = { name: 'kalana-portfolio', version: '1.0.0' };
 const capabilities = { tools: {} };
@@ -65,7 +65,7 @@ createServer(async (req,res) => {
       return json({serverInfo, capabilities, tools, transport:{type:'streamable-http',url:origin+'/mcp'}});
     if (path === '/lab') { res.setHeader('Location','/lab/'); return send(308); }
     if (path.endsWith('/')) path += 'index.html';
-    if (!files.has(path) && !/^\/assets\/[\w/-]+\.(webp|svg|woff2|jpg|txt)$/.test(path))
+    if (!files.has(path) && !/^\/assets\/[\w/-]+\.(webp|svg|woff2|jpg|png|txt)$/.test(path))
       return send(404,'Not found');
     if (pages.has(path)) {
       const md = pages.get(path);

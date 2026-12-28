@@ -1,8 +1,12 @@
 # Learnova AI Lab
 
-Interactive tools for learning computing concepts by experimenting in a browser.
+## Learnova CodeQuest
 
-## Projects
+Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.
+
+[Open Learnova on Zigma Kids](https://learnova.zigmakids.com/)
+
+## More experiments
 
 ### Digital Village 3D
 
@@ -21,12 +25,6 @@ A hands-on sandbox for understanding digital logic. Drop gates onto the canvas, 
 Make the internet’s invisible exchanges visible. Follow animated packet journeys, step through protocol lessons, and inspect the messages behind everyday connections.
 
 [Visit](https://protocol-explorer-rust.vercel.app/) · [Source](https://github.com/kaan84k/Protocol-Explorer)
-
-### Learnova CodeQuest
-
-Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.
-
-[Open Learnova on Zigma Kids](https://learnova.zigmakids.com/)
 
 ## Contact
 
