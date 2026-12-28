@@ -9,7 +9,7 @@ const header = document.querySelector('[data-header]');
 function setTheme(theme) {
   root.dataset.theme = theme;
   themeToggle.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`);
-  document.querySelector('meta[name="theme-color"]').content = document.body.dataset[theme + 'Color'] || (theme === 'dark' ? '#121110' : '#f6efe8');
+  document.querySelector('meta[name="theme-color"]').content = document.body.dataset[theme + 'Color'] || (theme === 'dark' ? '#100e24' : '#f6f5ff');
 }
 setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
 themeToggle.addEventListener('click', () => {

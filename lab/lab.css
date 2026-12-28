@@ -63,12 +63,12 @@
 :root {
   --bg:#091e20; --panel:#103134; --panel-raised:#173e40; --text:#f0f5f5;
   --muted:#b4ceca; --line:#93efd033; --header:#091e20f5;
-  --accent:#93efd0; --orange:#93efd0; --ink:#082c29;
+  --brand-ink:#082c29; --accent:#93efd0; --primary:#93efd0; --on-primary:#082c29;
 }
 :root[data-theme="light"] {
   --bg:#f3fbf8; --panel:#fff; --panel-raised:#daf6ed; --text:#12252d;
   --muted:#365752; --line:#126b5536; --header:#f3fbf8f5; --accent:#126b55;
-  --orange:#93efd0; --ink:#082c29;
+  --primary:#93efd0; --on-primary:#082c29;
 }
 .quest {
   background: url(../assets/lab/quest-valley.svg) center bottom / 100% 12vw no-repeat,

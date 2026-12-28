@@ -17,6 +17,34 @@ function filterProjects(category) {
 filters.forEach(button => button.addEventListener('click', () => filterProjects(button.dataset.filter)));
 filterProjects('all');
 
+// Reveal the story before the browser follows its fragment link.
+const story = document.getElementById('simplems');
+function revealStory() {
+  if (story.hidden) filterProjects('engineering');
+}
+document.querySelector('a[href="#simplems"]').addEventListener('click', revealStory);
+window.addEventListener('hashchange', () => {
+  if (location.hash === '#simplems' && story.hidden) {
+    revealStory();
+    story.scrollIntoView();
+  }
+});
+
+const orderSize = document.getElementById('order-size');
+const stock = Number(document.getElementById('stock').textContent);
+const loaves = n => n === 1 ? '1 loaf' : `${n} loaves`;
+function updateOrder() {
+  const quantity = orderSize.valueAsNumber;
+  const balance = stock - quantity;
+  document.getElementById('order-quantity').textContent = loaves(quantity);
+  orderSize.setAttribute('aria-valuetext', loaves(quantity));
+  document.getElementById('production').value = balance < 0
+    ? `Bake ${-balance} more ${balance === -1 ? 'loaf' : 'loaves'}`
+    : balance === 0 ? 'Exactly enough in stock' : `${loaves(balance)} left after the order`;
+}
+orderSize.addEventListener('input', updateOrder);
+updateOrder();
+
 const inputs = { a: true, b: true };
 function updateCircuit() {
   const on = inputs.a && inputs.b;

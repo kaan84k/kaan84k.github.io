@@ -7,7 +7,7 @@
       name="description"
       content="Portfolio of Kalana Hewapathirana - AI/ML engineer, full-stack developer, and computing educator building practical technology products."
     />
-    <meta name="theme-color" content="#121110" />
+    <meta name="theme-color" content="#100e24" />
     <meta
       property="og:title"
       content="Kalana Hewapathirana - AI/ML &amp; Full-Stack Developer"
@@ -17,7 +17,7 @@
       content="Practical AI systems, thoughtful web products, and computing education."
     />
     <meta property="og:type" content="website" />
-    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/portfolio-hero.webp" as="image" />
@@ -30,7 +30,7 @@
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch (_) {}
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261228-2" />
+    <link rel="stylesheet" href="styles.css?v=20261228-4" />
     <title>Kalana Hewapathirana - Portfolio</title>
     <script src="agents.js" defer></script>
     <link rel="alternate" type="text/markdown" href="/portfolio.md" />
@@ -142,7 +142,7 @@
         </div>
         <nav class="hero-topics" aria-label="Areas of work">
           <a href="#work">Applied AI <span>Speech, vision &amp; retrieval</span></a>
-          <a href="#capabilities">Software engineering <span>Interfaces, APIs &amp; developer tools</span></a>
+          <a href="#simplems">SimpleMS story <span>Retail &amp; wholesale software</span></a>
           <a href="lab/">Computing education <span>Learnova AI Lab</span></a>
         </nav>
       </section>
@@ -196,7 +196,7 @@
             <h2>Selected work<span class="heading-dot">.</span></h2>
           </div>
           <p>
-            Applied AI, public-data tools, developer utilities, and interactive learning experiences.
+            Business software, applied AI, public data tools and interactive learning experiences.
           </p>
         </div>
 
@@ -209,30 +209,43 @@
           </div>
           <span class="project-count" role="status" aria-live="polite" data-project-count>13 projects</span>
         </div>
-        <div class="featured-products">
-          <article class="product-feature" data-project data-category="engineering">
-            <a href="https://simplemsapp.com/" target="_blank" rel="noreferrer">
-              <div class="product-logo"><img src="assets/branding/simplems.svg" alt="" /></div>
-              <div class="product-details">
-                <span class="project-type">Retail &amp; wholesale</span>
-                <h3>SimpleMS</h3>
-                <p>SimpleMS brings counter sales and wholesale orders into one system. Staff can record payments and check stock, while managers track expenses, plan production and run payroll across locations.</p>
-                <span class="product-action">Visit SimpleMS <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
-              </div>
-            </a>
-          </article>
-          <article class="product-feature" data-project data-category="education engineering">
-            <a href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer">
-              <div class="product-logo"><img src="assets/branding/codequest-by-zigma-kids.svg" alt="" /></div>
-              <div class="product-details">
-                <span class="project-type">Computing education</span>
-                <h3>Learnova CodeQuest</h3>
-                <p>Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.</p>
-                <span class="product-action">Try CodeQuest <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
-              </div>
-            </a>
-          </article>
-        </div>
+        <article class="simplems-story" id="simplems" data-project data-category="engineering" aria-labelledby="simplems-title">
+          <div class="story-copy">
+            <p class="project-type">Project story · SimpleMS</p>
+            <h3 id="simplems-title">Can we fill the wholesale order?</h3>
+            <p>Imagine a café calling a bakery during the morning rush. It needs 80 loaves. The baker made 120, but the team has already sold 48 at the counter.</p>
+            <p>SimpleMS brings counter sales and wholesale orders together. Staff can check the stock before promising a delivery. With 72 loaves left, the baker only needs to bake eight more.</p>
+            <a class="button button-primary" href="https://simplemsapp.com/" target="_blank" rel="noreferrer">Visit SimpleMS <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+          </div>
+          <div class="story-visual">
+            <figure class="order-ticket">
+              <figcaption>
+                <img src="assets/branding/simplems.svg" alt="SimpleMS" width="1210" height="217" />
+                <span>Bakery example</span>
+              </figcaption>
+              <dl>
+                <div><dt>Loaves baked</dt><dd>120</dd></div>
+                <div><dt>Sold at the counter</dt><dd>−48</dd></div>
+                <div><dt>In stock</dt><dd id="stock">72</dd></div>
+              </dl>
+              <div class="order-label"><label for="order-size">Café order</label><strong id="order-quantity">80 loaves</strong></div>
+              <input type="range" id="order-size" min="1" max="120" value="80" aria-valuetext="80 loaves" />
+              <output for="order-size" id="production">Bake 8 more loaves</output>
+            </figure>
+          </div>
+        </article>
+
+        <article class="product-feature" data-project data-category="education engineering">
+          <a href="https://learnova.zigmakids.com/" target="_blank" rel="noreferrer">
+            <div class="product-logo"><img src="assets/branding/codequest-by-zigma-kids.svg" alt="" /></div>
+            <div class="product-details">
+              <span class="project-type">Computing education</span>
+              <h3>Learnova CodeQuest</h3>
+              <p>Lower secondary students build programs with blocks and see the matching pseudocode and Python side by side. They can run their code in the browser and check their work across 16 tutorials and two Grade 9 extensions.</p>
+              <span class="product-action">Try CodeQuest <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
+            </div>
+          </a>
+        </article>
         <article class="feature-project project-logic" data-project data-category="education engineering">
           <div class="project-copy">
             <div class="project-type">EdTech · TypeScript · Open source</div>
@@ -709,7 +722,7 @@
       <p><a href="/legal.html">Privacy &amp; licenses</a> · © <span data-year></span> Kalana Hewapathirana</p>
     </footer>
 
-    <script src="site.js?v=20261204" defer></script>
-    <script src="script.js?v=20261116" defer></script>
+    <script src="site.js?v=20261228-4" defer></script>
+    <script src="script.js?v=20261228-4" defer></script>
   </body>
 </html>

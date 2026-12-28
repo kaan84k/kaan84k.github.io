@@ -8,7 +8,11 @@ I’m a software developer and computing educator based in Sri Lanka. I build AI
 
 ### SimpleMS
 
-SimpleMS brings counter sales and wholesale orders into one system. Staff can record payments and check stock, while managers track expenses, plan production and run payroll across locations.
+**Can we fill the wholesale order?** Imagine a bakery that made 120 loaves and sold 48 at the counter. A café calls for 80. With 72 left, the baker needs to bake 8 more.
+
+SimpleMS brings counter sales and wholesale orders together. Staff can check stock and record payments. Managers can plan production, track expenses and run payroll across locations.
+
+[Try the bakery example](https://kaan84k.github.io/#simplems)
 
 [Visit SimpleMS](https://simplemsapp.com/)
 

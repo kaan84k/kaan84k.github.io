@@ -4,7 +4,7 @@ A responsive, accessible portfolio presenting Kalana's work across AI/ML, full-s
 
 ## Highlights
 
-- Featured SimpleMS and Learnova CodeQuest projects with original product logos, followed by selected GitHub projects
+- SimpleMS project story at `/#simplems` with an interactive bakery order example, followed by Learnova CodeQuest and selected GitHub projects
 - Direct links to GitHub, LinkedIn, Medium, and Hugging Face
 - Responsive dark/light design
 - Project filters for AI/ML, engineering, and education
@@ -51,6 +51,8 @@ Vision: To make learning accessible, engaging, and practical for every learner.
 
 ## Featured projects
 
+- SimpleMS - retail sales, wholesale orders and production planning
+- Learnova CodeQuest - block programming, pseudocode and Python
 - B&B CashDesk - café cashbook, cash flow, cheque tracking, and financial reports
 - Sri Lanka Anti-Corruption Dashboard
 - VarRegistry

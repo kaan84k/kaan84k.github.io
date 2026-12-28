@@ -5,6 +5,7 @@
 ## Portfolio
 
 - [Portfolio in Markdown](https://kaan84k.github.io/portfolio.md): Background, projects and professional profiles.
+- [SimpleMS project story](https://kaan84k.github.io/#simplems) follows a bakery from counter sales to production planning.
 - [Selected work](https://kaan84k.github.io/#work): Project descriptions, demos and source links.
 - [Learnova AI Lab](https://kaan84k.github.io/lab/lab.md): Interactive learning tools.
 - [Contact](https://kaan84k.github.io/#contact): Professional opportunities and collaborations.
