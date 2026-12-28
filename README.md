@@ -4,12 +4,12 @@ A responsive, accessible portfolio presenting Kalana's work across AI/ML, full-s
 
 ## Highlights
 
-- Selected GitHub projects with focused case-study copy
+- Featured SimpleMS and Learnova CodeQuest projects with original product logos, followed by selected GitHub projects
 - Direct links to GitHub, LinkedIn, Medium, and Hugging Face
 - Responsive dark/light design
 - Project filters for AI/ML, engineering, and education
 - Interactive AND-gate demo inspired by LogicLab
-- Learnova AI Lab at `/lab/`, a responsive two-column showcase of Digital Village 3D, LogicLab, and Protocol Explorer
+- Learnova AI Lab at `/lab/`, a responsive two-column showcase of Digital Village 3D, LogicLab, Protocol Explorer, and Learnova CodeQuest
 - Self-hosted DM Sans body text and Space Grotesk headings, responsive mobile navigation, and light/dark themes
 - Content remains visible without JavaScript; preference storage is optional
 - No build step or runtime dependency
@@ -34,7 +34,7 @@ monogram fallback.
 Visit `/lab/` on the same server to browse Learnova AI Lab. Shared theme, navigation,
 and footer behavior lives in `site.js`; portfolio filters and the AND-gate demo
 live in `script.js`. The lab's screenshots are served locally, and application/source links open
-Digital Village, LogicLab, and Protocol Explorer separately without embedding the apps.
+Digital Village, LogicLab, Protocol Explorer, and Learnova CodeQuest separately without embedding the apps.
 
 Learnova AI Lab: *Explore. Interact. Understand.*
 
