@@ -39,10 +39,9 @@
       content="Take an illustrated ride on Sri Lanka’s blue train from Colombo Fort into tea country, through Ella and across the Nine Arch Bridge."
     />
     <link rel="icon" href="./mark.svg" />
-    <link rel="preload" href="./art/cab.webp" as="image" />
-    <link rel="preload" href="./art/fort.webp" as="image" />
-    <script type="module" crossorigin src="./assets/index-dwenmm6p.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D1Uu_h3S.css">
+    <link rel="preload" href="./production/landscapes/01-colombo-exterior.webp" as="image" />
+    <script type="module" crossorigin src="./assets/index-Dwz4gyqy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DRcOHX2O.css">
   </head>
   <body>
     <svg
@@ -109,8 +108,6 @@
         <div class="view" id="fort">
           <div class="painting">
             <div class="sun"></div>
-            <div class="side"></div>
-            <div class="engine"></div>
           </div>
         </div>
         <div id="passage"></div>
@@ -161,6 +158,7 @@
         <p class="lead"></p>
         <div class="more">
           <button id="read" aria-haspopup="dialog"><span aria-hidden="true">+</span> Field notes</button>
+          <button class="action" id="continue" hidden><span></span><svg><use href="#right" /></svg></button>
           <button class="action" id="finish" aria-haspopup="dialog" hidden>
             <svg><use href="#ticket" /></svg> Journey summary
           </button>
